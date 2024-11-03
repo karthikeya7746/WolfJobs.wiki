@@ -1,9 +1,9 @@
-About WolfJobs
-Looking to kickstart a side gig or find a full-time job? WolfJobs is your go-to platform, connecting recruiters with talent ready for both short-term and full-time roles. Here, you have the freedom to dive into new opportunities, earn, and adapt – whether for a quick stint or a long-term position!
+# About WolfJobs
+**Looking to kickstart a side gig or find a full-time job? WolfJobs is your go-to platform, connecting recruiters with talent ready for both short-term and full-time roles. Here, you have the freedom to dive into new opportunities, earn, and adapt – whether for a quick stint or a long-term position!
 
 Based right here on campus, WolfJobs leads as the premier student employment portal. From short-term tech projects to part-time shifts at campus facilities, or full-time roles offering stability and growth, there’s a perfect match waiting for you on WolfJobs.
 
-Why Choose WolfJobs?
+**# Why Choose WolfJobs?
 A Community That Values You: At WolfJobs, you’re more than just an employee; you’re part of a dynamic community that celebrates each individual. Step into our “pack” and find your place to grow and succeed! 🐺🎉
 
 Competitive & Flexible: We believe in rewarding hard work with competitive pay and adaptable schedules, recognizing the value of your time and commitment.
